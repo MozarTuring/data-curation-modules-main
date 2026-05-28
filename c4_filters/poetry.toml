@@ -1,7 +1,6 @@
-[repositories.tno-gptnl]
-url = "https://ci.tno.nl/gitlab/api/v4/projects/16649/packages/pypi"
+[repositories.liu-pypi]
+url = "https://gitlab.liu.se/api/v4/projects/58199/packages/pypi"
 
-[http-basic.tno-gptnl]
+[http-basic.liu-pypi]
 username = "__token__"
-password = "glpat-5ijEbQQN_cg1BVgeidch"
-# This is a project access token of the private package index and expires on July 3, 2025.
+password = "glpat-QZDNT3exUzC55owLz1VC"
